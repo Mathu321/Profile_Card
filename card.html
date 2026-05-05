@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mathew</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0f0f0f;
+  color: #fff;
+}
+
+.container {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px 20px;
+}
+
+.card-wrapper {
+  position: relative;
+  border-radius: 40px;
+  width: 90%;
+  max-width: 380px;
+}
+
+.card-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: 40px;
+  background: linear-gradient(135deg, #6366f1, #ec4899);
+  z-index: 0;
+  opacity: 0.45;
+  filter: blur(12px);
+  transition: opacity 0.3s;
+}
+
+.card-wrapper:hover::before {
+  opacity: 0.7;
+}
+
+.card {
+  position: relative;
+  z-index: 1;
+  background: #1a1a1a;
+  border-radius: 40px;
+  padding: 28px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+  transition: transform 0.3s;
+}
+
+.card-wrapper:hover .card {
+  transform: translateY(-6px) scale(1.015);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #ec4899);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.info h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 18px;
+}
+
+.info p {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 2px;
+}
+
+.bio {
+  margin: 16px 0;
+  font-size: 13px;
+  color: #bbb;
+  line-height: 1.65;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag {
+  font-size: 11px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: #252525;
+  border: 1px solid #333;
+  cursor: pointer;
+  transition: 0.2s;
+  user-select: none;
+}
+
+.tag:hover {
+  background: linear-gradient(135deg, #6366f1, #ec4899);
+  border-color: transparent;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.btn:hover { opacity: 0.82; transform: translateY(-1px); }
+
+.btn-primary {
+  background: linear-gradient(135deg, #6366f1, #ec4899);
+  color: #fff;
+}
+
+.btn-ghost {
+  background: #252525;
+  color: #ccc;
+  border: 1px solid #333;
+}
+
+.contact {
+  text-align: center;
+  padding: 30px 20px;
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+.contact h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.contact a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 13px;
+  transition: color 0.2s;
+}
+
+.contact a:hover { color: #fff; }
+
+footer {
+  text-align: center;
+  padding: 16px 20px 24px;
+  color: #555;
+  font-size: 12px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="card-wrapper">
+    <div class="card">
+      <div class="top">
+        <div class="avatar" id="avatar"></div>
+        <div class="info">
+          <h2>Mathew C Kurian</h2>
+          <p>Student · Developer</p>
+        </div>
+      </div>
+
+      <p class="bio">Turning curiosity into code and growing every day.</p>
+
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">Java</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">HTML / CSS</span>
+        <span class="tag">C</span>
+      </div>
+
+      <div class="actions">
+        <a href="https://www.linkedin.com/" class="btn btn-primary">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://github.com/" class="btn btn-ghost">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="contact">
+  <h3>Contact</h3>
+  <a href="mailto:mathewckurian3@gmail.com">mathewckurian3@gmail.com</a>
+</div>
+
+<footer>© 2026 Mathew C Kurian</footer>
+
+<script>
+  const name = "Mathew C Kurian";
+  document.getElementById("avatar").innerText =
+    name.split(" ").map(n => n[0]).join("").slice(0, 2);
+</script>
+
+</body>
+</html>
